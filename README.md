@@ -1,13 +1,6 @@
-<div align="center" style="position: relative;">
-
-  <img src="cybersecurity-banner.png" width="100%" />
-
-  <h1>
-    <i>Shimaa Ibrahim</i>
-  </h1>
-
-</div>
-
+<p align="center">
+  <img src="cybersecurity-banner.png" width="100%" alt="Cybersecurity Banner">
+</p>
 ---
 # Shimaa Ibrahim
 
