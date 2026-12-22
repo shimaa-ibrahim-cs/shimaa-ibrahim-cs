@@ -32,3 +32,5 @@ Computer Science student at Sohag University, interested in Cybersecurity, Web P
 ---
 
 *Always learning. Always building.*
+
+- **Email:** abrahymabwqylmhmd@gmail.com
