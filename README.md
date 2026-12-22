@@ -1,16 +1,34 @@
-## Hi there 👋
+# Shimaa Ibrahim
 
-<!--
-**shimaa-ibrahim-cs/shimaa-ibrahim-cs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Web Penetration Tester
 
-Here are some ideas to get you started:
+Computer Science student at Sohag University, interested in Cybersecurity, Web Penetration Testing, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Studying Computer Science at Sohag University.
+- Interested in Web Security and Penetration Testing.
+- Learning Linux, Networking, and Programming.
+- Exploring Python, SQL, and Backend Development.
+- Building practical projects and improving my technical skills.
+
+### Technical Skills
+
+- **Programming:** Python, C++, C#
+- **Database:** SQL
+- **Web:** HTML
+- **Operating Systems:** Linux
+- **Networking:** Computer Networking
+
+### Featured Projects
+
+- [Prison Management System](https://github.com/shimaa-ibrahim-cs/PrisonManagementSystem) — C# Windows Forms and SQL Server.
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/shimaa-ibrahim-50519035a/)
+- [GitHub](https://github.com/shimaa-ibrahim-cs)
+- **Email:** abrahymabwqylmhmd@gmail.com
+
+---
+
+*Always learning. Always building.*
