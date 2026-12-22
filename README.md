@@ -2,7 +2,7 @@
   <img src="cybersecurity-banner.png" width="100%" alt="Cybersecurity Banner">
 </p>
 
-Shimaa Ibrahim
+<h1 align="center"><i>Shimaa Ibrahim</i></h1>
 
 ### Computer Science Student | Aspiring Web Penetration Tester
 
